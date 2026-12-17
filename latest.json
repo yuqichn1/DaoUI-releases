@@ -1,0 +1,9 @@
+{
+  "version": "1.0",
+  "build": 100,
+  "url": "https://github.com/yuqichn1/DaoUI-releases/releases/download/v1.0/DaoUI-v1.0.zip",
+  "sha256": "9df1946832c03f9ae825cd527f34b7adc7d9b607315438d38d84ef508c3c477e",
+  "dmg": "https://github.com/yuqichn1/DaoUI-releases/releases/download/v1.0/DaoUI-v1.0.dmg",
+  "dmg_sha256": "fde91543c0b70f32fed0c64ddb2cec285b1b0402483e731359d324fb16204ef7",
+  "notes": "DaoUI v1.0"
+}
