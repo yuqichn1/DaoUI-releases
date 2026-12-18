@@ -1,9 +1,9 @@
 {
-  "version": "1.0.1",
-  "build": 101,
-  "url": "https://github.com/yuqichn1/DaoUI-releases/releases/download/v1.0.1/DaoUI-v1.0.1.zip",
-  "sha256": "082a0f0d1a1cf88a4f3e329bb607365f8ec5d6ac1ccc35534bd9bb48f81d1d2c",
-  "dmg": "https://github.com/yuqichn1/DaoUI-releases/releases/download/v1.0.1/DaoUI-v1.0.1.dmg",
-  "dmg_sha256": "ad0c2549e9e37e772aa58ce6b17b5cf3d18d957ffa3ec07bb6e99378a66bc808",
-  "notes": "修复 8 格快捷栏边框检测；新增 ESC 官方蓝色菜单自动避让"
+  "version": "1.0.2",
+  "build": 102,
+  "url": "https://github.com/yuqichn1/DaoUI-releases/releases/download/v1.0.2/DaoUI-v1.0.2.zip",
+  "sha256": "ac38993902815c7ad7bdaf4bab36de1929f0cafce50116a12694b4a2f5bdb631",
+  "dmg": "https://github.com/yuqichn1/DaoUI-releases/releases/download/v1.0.2/DaoUI-v1.0.2.dmg",
+  "dmg_sha256": "e8ec7edd1d13cfe58eb6805be1c2ff9e0d6c42d98f2bd33ef61b394c6e5da90b",
+  "notes": "修复全屏模式下皮肤无法显示的问题，全面支持窗口化与全屏全部 10 档分辨率（800×600 至 1920×1080）自动识别、黑边/拉伸适配与高清渲染"
 }
