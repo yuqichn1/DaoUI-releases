@@ -1,9 +1,9 @@
 {
-  "version": "1.0.2",
-  "build": 102,
-  "url": "https://github.com/yuqichn1/DaoUI-releases/releases/download/v1.0.2/DaoUI-v1.0.2.zip",
-  "sha256": "ac38993902815c7ad7bdaf4bab36de1929f0cafce50116a12694b4a2f5bdb631",
-  "dmg": "https://github.com/yuqichn1/DaoUI-releases/releases/download/v1.0.2/DaoUI-v1.0.2.dmg",
-  "dmg_sha256": "e8ec7edd1d13cfe58eb6805be1c2ff9e0d6c42d98f2bd33ef61b394c6e5da90b",
-  "notes": "修复全屏模式下皮肤无法显示的问题，全面支持窗口化与全屏全部 10 档分辨率（800×600 至 1920×1080）自动识别、黑边/拉伸适配与高清渲染"
+  "version": "1.0.3",
+  "build": 103,
+  "url": "https://github.com/yuqichn1/DaoUI-releases/releases/download/v1.0.3/DaoUI-v1.0.3.zip",
+  "sha256": "5eae9ad4912e363c18bfe6789698d237c3f4c54e54aa256d4a82ac8aefae018a",
+  "dmg": "https://github.com/yuqichn1/DaoUI-releases/releases/download/v1.0.3/DaoUI-v1.0.3.dmg",
+  "dmg_sha256": "40c003635227035a644c821c2f73058f44a0b951a5895436cc00883bc42256e0",
+  "notes": "修复全屏下小地图外框被放大变形、无法贴合原版小地图的问题，修复全屏下等级数字读取错误（如 57 显示成 23），并在窗口化与全屏全部 10 档分辨率下核对小地图、底栏、快捷栏等叠加元素的自适应尺寸与等级、HP/MP/EXP 读数"
 }
