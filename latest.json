@@ -1,9 +1,9 @@
 {
-  "version": "1.1.0",
-  "build": 110,
-  "url": "https://github.com/yuqichn1/DaoUI-releases/releases/download/v1.1.0/DaoUI-v1.1.0.zip",
-  "sha256": "d4f5f5d398fb8a2aefe8532b9c00b2555064066c97c8e8e8b0b7969266092f28",
-  "dmg": "https://github.com/yuqichn1/DaoUI-releases/releases/download/v1.1.0/DaoUI-v1.1.0.dmg",
-  "dmg_sha256": "44012e6f5a0b01075b118c4e03a4f293b2f0e4506cf2d628f912c9e0c2ddda9e",
-  "notes": "新增冒险岛2原版皮肤：选中冒险岛2后整个启动器窗口换成冒险岛2原版界面风格，皮肤列表中冒险岛2排在 World of Warcraft 下面；修复冒险岛2皮肤经验百分比显示缩小 100 倍的问题（如 75% 显示成 0.75%）；统一冒险岛2主题下的对勾样式"
+  "version": "1.1.1",
+  "build": 111,
+  "url": "https://github.com/yuqichn1/DaoUI-releases/releases/download/v1.1.1/DaoUI-v1.1.1.zip",
+  "sha256": "7cef368fdbb70b7c102a39aafeccd5e737e9b9a9f5aea7a0f4f7c8a7edc7fba0",
+  "dmg": "https://github.com/yuqichn1/DaoUI-releases/releases/download/v1.1.1/DaoUI-v1.1.1.dmg",
+  "dmg_sha256": "300a616a7183a5a5745da52a36971ee7fc16ef267873726bda234e13782b68e7",
+  "notes": "修复冒险岛2皮肤：8 格快捷栏弹出时下面一排小图标被隐藏的问题；小地图换成冒险岛2风格的浅银灰地图名栏，地名居中、不加图标，外框贴合地图画面，去掉下方黑色空档；修复小地图地名过长时只显示一部分的问题，长地名会换成两行完整显示"
 }
