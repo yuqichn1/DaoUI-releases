@@ -1,9 +1,9 @@
 {
-  "version": "1.2.0",
-  "build": 120,
-  "url": "https://github.com/yuqichn1/DaoUI-releases/releases/download/v1.2.0/DaoUI-v1.2.0.zip",
-  "sha256": "a736a958e4bc9351f69c5fa5af7bf8519e9cb9fc441fca3ddbe22695ff4d513c",
-  "dmg": "https://github.com/yuqichn1/DaoUI-releases/releases/download/v1.2.0/DaoUI-v1.2.0.dmg",
-  "dmg_sha256": "8abf0468a37e930414fc75a74115c0eddd6257757a623c1f8dd6bce8a58e0fa9",
-  "notes": "新增 Diablo 4（暗黑破坏神4）皮肤及全套暗黑4定制启动器与设置窗口主题；全分辨率（800×600 至 1920×1080）兼容适配；离线 Cinzel 哥特衬线字体与健康自检修复。"
+  "version": "1.2.1",
+  "build": 121,
+  "url": "https://github.com/yuqichn1/DaoUI-releases/releases/download/v1.2.1/DaoUI-v1.2.1.zip",
+  "sha256": "606873a78cb84a531c3d6061bca511eb48c08a2c50f631d064d9093ced3074c3",
+  "dmg": "https://github.com/yuqichn1/DaoUI-releases/releases/download/v1.2.1/DaoUI-v1.2.1.dmg",
+  "dmg_sha256": "faba448f9b360df62aa5744a8e200e9fd7115797f1fed271b6d8d38eb61dbed0",
+  "notes": "更换正版 Diablo 4 官方 Logo；补齐 Diablo 4 皮肤原生光标层素材并升级 HUD 鼠标悬停命中区，彻底修复鼠标移到 Diablo 4 HUD 上消失的问题。"
 }
