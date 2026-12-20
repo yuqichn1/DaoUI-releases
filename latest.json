@@ -1,9 +1,9 @@
 {
-  "version": "1.3.0",
-  "build": 130,
-  "url": "https://github.com/yuqichn1/DaoUI-releases/releases/download/v1.3.0/DaoUI-v1.3.0.zip",
-  "sha256": "0f04274b11d6c6ca2d6dddbcd4fdef19368a66dfdd55e75734c2bf92c372377a",
-  "dmg": "https://github.com/yuqichn1/DaoUI-releases/releases/download/v1.3.0/DaoUI-v1.3.0.dmg",
-  "dmg_sha256": "30e9f8a0d59b040bc35f749efde5ce14a167c7d8feabed9093807e1d60372ad3",
-  "notes": "新增星际争霸2（人族、神族）与塞尔达传说复古像素 3 套新皮肤；全套 6 款皮肤启动窗口去除头像并配齐三套新皮肤定制启动窗。"
+  "version": "1.4.0",
+  "build": 140,
+  "url": "https://github.com/yuqichn1/DaoUI-releases/releases/download/v1.4.0/DaoUI-v1.4.0.zip",
+  "sha256": "c73456d3b0257f8230960e9d3e6d4dfbe20e6f5ea60a1bf930b9a7bc82fc5683",
+  "dmg": "https://github.com/yuqichn1/DaoUI-releases/releases/download/v1.4.0/DaoUI-v1.4.0.dmg",
+  "dmg_sha256": "5ba33d25d1d72fe4df3106852be87c9d90f7222e1d7a4e50963be64bbbb784c6",
+  "notes": "新增宝可梦《火红/叶绿》复古像素皮肤（精灵球动态弹出与16只关都标志性宝可梦GIF轮播+专属启动页主题）；修复WoW与冒险岛2启动页边框细节；优化星际2与塞尔达全分辨率及8格快捷键兼容性"
 }
