@@ -1,9 +1,9 @@
 {
-  "version": "1.4.0",
-  "build": 140,
-  "url": "https://github.com/yuqichn1/DaoUI-releases/releases/download/v1.4.0/DaoUI-v1.4.0.zip",
-  "sha256": "c73456d3b0257f8230960e9d3e6d4dfbe20e6f5ea60a1bf930b9a7bc82fc5683",
-  "dmg": "https://github.com/yuqichn1/DaoUI-releases/releases/download/v1.4.0/DaoUI-v1.4.0.dmg",
-  "dmg_sha256": "5ba33d25d1d72fe4df3106852be87c9d90f7222e1d7a4e50963be64bbbb784c6",
-  "notes": "新增宝可梦《火红/叶绿》复古像素皮肤（精灵球动态弹出与16只关都标志性宝可梦GIF轮播+专属启动页主题）；修复WoW与冒险岛2启动页边框细节；优化星际2与塞尔达全分辨率及8格快捷键兼容性"
+  "version": "1.4.1",
+  "build": 141,
+  "url": "https://github.com/yuqichn1/DaoUI-releases/releases/download/v1.4.1/DaoUI-v1.4.1.zip",
+  "sha256": "009131961c4480e572a45148b037136cac9346a97acaed0612a7e27707eedfd6",
+  "dmg": "https://github.com/yuqichn1/DaoUI-releases/releases/download/v1.4.1/DaoUI-v1.4.1.dmg",
+  "dmg_sha256": "e7171caff0b406cd3115962e3abd000bd26775a8f27fcbe1bce576964425770e",
+  "notes": "修复宝可梦《火红/叶绿》启动页右下角「启动」按钮（改用纯正 GBA 火红琥珀金双像素框 + 精灵球图标，不再复用魔兽按钮）；更新塞尔达复古皮肤 10 颗心 × 1/4 心（40 等分）动态血量比例算法并加入残血不提前归零保护"
 }
