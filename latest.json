@@ -1,9 +1,9 @@
 {
-  "version": "1.2.1",
-  "build": 121,
-  "url": "https://github.com/yuqichn1/DaoUI-releases/releases/download/v1.2.1/DaoUI-v1.2.1.zip",
-  "sha256": "606873a78cb84a531c3d6061bca511eb48c08a2c50f631d064d9093ced3074c3",
-  "dmg": "https://github.com/yuqichn1/DaoUI-releases/releases/download/v1.2.1/DaoUI-v1.2.1.dmg",
-  "dmg_sha256": "faba448f9b360df62aa5744a8e200e9fd7115797f1fed271b6d8d38eb61dbed0",
-  "notes": "更换正版 Diablo 4 官方 Logo；补齐 Diablo 4 皮肤原生光标层素材并升级 HUD 鼠标悬停命中区，彻底修复鼠标移到 Diablo 4 HUD 上消失的问题。"
+  "version": "1.3.0",
+  "build": 130,
+  "url": "https://github.com/yuqichn1/DaoUI-releases/releases/download/v1.3.0/DaoUI-v1.3.0.zip",
+  "sha256": "0f04274b11d6c6ca2d6dddbcd4fdef19368a66dfdd55e75734c2bf92c372377a",
+  "dmg": "https://github.com/yuqichn1/DaoUI-releases/releases/download/v1.3.0/DaoUI-v1.3.0.dmg",
+  "dmg_sha256": "30e9f8a0d59b040bc35f749efde5ce14a167c7d8feabed9093807e1d60372ad3",
+  "notes": "新增星际争霸2（人族、神族）与塞尔达传说复古像素 3 套新皮肤；全套 6 款皮肤启动窗口去除头像并配齐三套新皮肤定制启动窗。"
 }
